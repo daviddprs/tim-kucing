@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistem Pakar Diagnosa Penyakit Kucing</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Sistem Pakar Diagnosa Penyakit Kucing</h1>
+    <p class="subtitle">Metode Inferensi: Forward Chaining</p>
+
+    <div class="box">
+        <h2>Pilih Gejala</h2>
+        <div id="daftarGejala" class="gejala"></div>
+
+        <div class="actions">
+            <button class="diagnosa" onclick="diagnosa()">Diagnosa</button>
+            <button class="reset" onclick="resetForm()">Reset</button>
+        </div>
+    </div>
+
+    <div class="box">
+        <h2>Hasil Diagnosa</h2>
+        <div id="hasil" class="hasil">
+            Silakan pilih gejala lalu klik tombol Diagnosa.
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
